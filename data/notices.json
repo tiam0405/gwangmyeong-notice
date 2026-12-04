@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T13:17:49+09:00",
+  "updated_at": "2026-12-05T02:59:02+09:00",
   "notices": [
     {
       "key": "lh:2015122300021166",
@@ -12,9 +12,9 @@
       "apply_end": "2026-12-22",
       "region": "경기도",
       "address": null,
-      "housing_type": "집주인임대",
+      "housing_type": "매입임대",
       "target": null,
-      "summary": "집주인임대",
+      "summary": "매입임대 / 다가구주택 / 총 255호",
       "apply_method": "LH청약플러스(apply.lh.or.kr) 또는 LH청약플러스 앱에서 온라인 신청\n자격·임대료·일정 등 자세한 내용은 공고 원문(첨부 공고문)에서 확인하세요",
       "institution": "LH",
       "attachments": [
