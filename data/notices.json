@@ -1,6 +1,44 @@
 {
-  "updated_at": "2026-11-27T18:39:25+09:00",
+  "updated_at": "2026-12-04T13:17:49+09:00",
   "notices": [
+    {
+      "key": "lh:2015122300021166",
+      "source": "lh",
+      "source_id": "2015122300021166",
+      "title": "[경기남부] 집주인 임대주택 예비입주자 모집공고",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021166&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=36&mi=1026",
+      "posted_at": "2026-12-04",
+      "apply_start": "2026-12-16",
+      "apply_end": "2026-12-22",
+      "region": "경기도",
+      "address": null,
+      "housing_type": "집주인임대",
+      "target": null,
+      "summary": "집주인임대",
+      "apply_method": "LH청약플러스(apply.lh.or.kr) 또는 LH청약플러스 앱에서 온라인 신청\n자격·임대료·일정 등 자세한 내용은 공고 원문(첨부 공고문)에서 확인하세요",
+      "institution": "LH",
+      "attachments": [
+        {
+          "name": "경기남부집주인임대주택입주자모집공고문(2026.12.04).hwpx",
+          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69761237",
+          "kind": "공고문(hwp)"
+        },
+        {
+          "name": "경기남부집주인임대주택입주자모집공고문(2026.12.04).pdf",
+          "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69761239",
+          "kind": "공고문(PDF)"
+        }
+      ],
+      "alert": true,
+      "tags": [
+        "광명 포함 여부 확인 필요"
+      ],
+      "map_url": null,
+      "alert_reason": null,
+      "notified_at": "2026-12-04T13:17:49+09:00",
+      "reminded_at": null,
+      "first_seen_at": "2026-12-04T13:17:46+09:00"
+    },
     {
       "key": "gh:sr7155-855",
       "source": "gh",
