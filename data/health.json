@@ -1,12 +1,12 @@
 {
   "myhome": {
     "last_ok": "2026-12-18",
-    "last_error": null,
+    "last_error": "ConnectTimeout: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1613000/HWSPR02/rsdtRcritNtcList?serviceKey=359e0ab28c3fd24b2814d09977b0c2505ad1b4e289d310cafb621",
     "warned": false
   },
   "lh": {
     "last_ok": "2026-12-18",
-    "last_error": null,
+    "last_error": "ConnectTimeout: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B552555/lhLeaseNoticeInfo1/lhLeaseNoticeInfo1?serviceKey=359e0ab28c3fd24b2814d09977b0c2505ad1b4e2",
     "warned": false
   },
   "gh": {
