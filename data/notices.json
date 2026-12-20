@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T01:21:05+09:00",
+  "updated_at": "2026-12-21T00:17:17+09:00",
   "notices": [
     {
       "key": "lh:2015122300021166",
@@ -36,7 +36,7 @@
       "map_url": null,
       "alert_reason": null,
       "notified_at": "2026-12-04T13:17:49+09:00",
-      "reminded_at": null,
+      "reminded_at": "2026-12-21T00:17:17+09:00",
       "first_seen_at": "2026-12-04T13:17:46+09:00"
     },
     {
