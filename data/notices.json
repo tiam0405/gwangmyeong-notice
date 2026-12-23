@@ -1,6 +1,85 @@
 {
-  "updated_at": "2026-12-23T01:48:28+09:00",
+  "updated_at": "2026-12-23T18:59:48+09:00",
   "notices": [
+    {
+      "key": "myhome:21700",
+      "source": "myhome",
+      "source_id": "21700",
+      "title": "광명소하 행복주택(일자리연계형 지원주택) 입주자 추가모집",
+      "url": "https://house.gmuc.co.kr/?menu=notice",
+      "posted_at": "2026-12-23",
+      "apply_start": "2027-01-04",
+      "apply_end": "2027-01-06",
+      "region": "경기도 광명시 소하동",
+      "address": "경기도 광명시 소하동 1342-5",
+      "housing_type": "행복주택",
+      "target": null,
+      "summary": "행복주택 / 아파트 / 총 8호",
+      "apply_method": "광명도시공사 청약센터(house.gmuc.co.kr)에서 신청",
+      "institution": "광명도시공사",
+      "attachments": [],
+      "alert": false,
+      "tags": [],
+      "map_url": "https://map.naver.com/p/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EA%B4%91%EB%AA%85%EC%8B%9C%20%EC%86%8C%ED%95%98%EB%8F%99%201342-5",
+      "alert_reason": null,
+      "duplicate_of": "gm_corp:197",
+      "notified_at": null,
+      "reminded_at": null,
+      "first_seen_at": "2026-12-23T18:59:46+09:00"
+    },
+    {
+      "key": "gm_corp:197",
+      "source": "gm_corp",
+      "source_id": "197",
+      "title": "광명소하 행복주택(일자리연계형 지원주택) 입주자 추가모집",
+      "url": "https://house.gmuc.co.kr/jsp/guser/notice_view.jsp?Noticeid=197",
+      "posted_at": "2026-12-23",
+      "apply_start": "2027-01-04",
+      "apply_end": "2027-01-06",
+      "region": "경기도 광명시",
+      "address": null,
+      "housing_type": "행복주택",
+      "target": null,
+      "summary": "모집호수: 총 8호(공급형 22㎡, 24㎡)\n대상주택: 경기도 광명시 소하동 1342-5번지, THE+광명(소하제2노외주차장 부지)",
+      "apply_method": "신청장소: 광명도시공사 청약센터(house.gmuc.co.kr)\n방문접수의 경우 정보취약계층(65세 이상 고령자 및 장애인 등)에 한해 가능합니다.\n방문접수 기간: 2027. 1. 4.(월) ~ 2027. 1. 6.(수)\n자격·임대료·일정 등 자세한 내용은 공고 원문(첨부 공고문)에서 확인하세요",
+      "institution": "광명도시공사",
+      "attachments": [
+        {
+          "name": "2 서류신청 별첨서류.hwp",
+          "kind": "gmuc",
+          "url": "https://house.gmuc.co.kr/jsp/admin/fileDownload.jsp",
+          "form": {
+            "file_id": "125",
+            "detail_file_id": "310"
+          }
+        },
+        {
+          "name": "3 현장접수 공급신청서.hwp",
+          "kind": "gmuc",
+          "url": "https://house.gmuc.co.kr/jsp/admin/fileDownload.jsp",
+          "form": {
+            "file_id": "125",
+            "detail_file_id": "311"
+          }
+        },
+        {
+          "name": "1 광명소하 입주자 추가모집 공고문.pdf",
+          "kind": "gmuc",
+          "url": "https://house.gmuc.co.kr/jsp/admin/fileDownload.jsp",
+          "form": {
+            "file_id": "125",
+            "detail_file_id": "309"
+          }
+        }
+      ],
+      "alert": true,
+      "tags": [],
+      "map_url": null,
+      "alert_reason": null,
+      "notified_at": "2026-12-23T18:59:48+09:00",
+      "reminded_at": null,
+      "first_seen_at": "2026-12-23T18:59:46+09:00"
+    },
     {
       "key": "lh:2015122300021166",
       "source": "lh",
