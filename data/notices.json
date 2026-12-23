@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T18:59:48+09:00",
+  "updated_at": "2026-12-24T01:39:56+09:00",
   "notices": [
     {
       "key": "myhome:21700",
@@ -72,13 +72,14 @@
           }
         }
       ],
-      "alert": true,
+      "alert": false,
       "tags": [],
       "map_url": null,
       "alert_reason": null,
       "notified_at": "2026-12-23T18:59:48+09:00",
       "reminded_at": null,
-      "first_seen_at": "2026-12-23T18:59:46+09:00"
+      "first_seen_at": "2026-12-23T18:59:46+09:00",
+      "duplicate_of": "myhome:21700"
     },
     {
       "key": "lh:2015122300021166",
