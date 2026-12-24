@@ -1,6 +1,50 @@
 {
-  "updated_at": "2026-12-24T01:39:56+09:00",
+  "updated_at": "2026-12-24T16:22:02+09:00",
   "notices": [
+    {
+      "key": "gm_city:bbs-20261224093704699",
+      "source": "gm_city",
+      "source_id": "bbs-20261224093704699",
+      "title": "광명소하 행복주택(일자리연계형 지원주택) 입주자 추가모집",
+      "url": "https://www.gm.go.kr/pt/user/bbs/BD_selectBbs.do?q_bbsCode=2032&q_bbscttSn=20261224093704699",
+      "posted_at": "2026-12-24",
+      "apply_start": "2027-01-04",
+      "apply_end": "2027-01-06",
+      "region": "경기도 광명시",
+      "address": null,
+      "housing_type": "행복주택",
+      "target": "고령자, 장애인",
+      "summary": "○ 모집호수: 총 8호(공급형 22㎡, 24㎡)",
+      "apply_method": "청약신청장소: 광명도시공사 청약센터(house.gmuc.co.kr)\n자격·임대료·일정 등 자세한 내용은 공고 원문(첨부 공고문)에서 확인하세요",
+      "institution": "광명시청 예산법무과",
+      "attachments": [
+        {
+          "name": "광명소하 입주자 추가모집 공고문.hwpx",
+          "kind": "file",
+          "url": "https://www.gm.go.kr/component/file/ND_fileDownload.do?q_fileSn=303126&q_fileId=4d32edf9-6ffb-4f42-85e9-e524cbaa8668"
+        },
+        {
+          "name": "서류신청 별첨서류.hwpx",
+          "kind": "file",
+          "url": "https://www.gm.go.kr/component/file/ND_fileDownload.do?q_fileSn=303126&q_fileId=a406f852-61aa-491b-ae6f-08d4a59dd7c8"
+        },
+        {
+          "name": "현장접수 공급신청서.hwpx",
+          "kind": "file",
+          "url": "https://www.gm.go.kr/component/file/ND_fileDownload.do?q_fileSn=303126&q_fileId=b6e9daa7-e97e-4b6f-b185-2c72e72f9733"
+        }
+      ],
+      "alert": false,
+      "tags": [
+        "고령자 해당 가능"
+      ],
+      "map_url": null,
+      "alert_reason": null,
+      "duplicate_of": "myhome:21700",
+      "notified_at": null,
+      "reminded_at": null,
+      "first_seen_at": "2026-12-24T16:22:01+09:00"
+    },
     {
       "key": "myhome:21700",
       "source": "myhome",
