@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T16:22:02+09:00",
+  "updated_at": "2026-12-24T19:24:02+09:00",
   "notices": [
     {
       "key": "gm_city:bbs-20261224093704699",
@@ -46,6 +46,44 @@
       "first_seen_at": "2026-12-24T16:22:01+09:00"
     },
     {
+      "key": "gh:sr7155-949",
+      "source": "gh",
+      "source_id": "sr7155-949",
+      "title": "'26년 경기도형 창업특화주택 입주자 추가(2차) 모집 공고(운영기관 : 나눔과미래)",
+      "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancDetailView.do?pbancNo=949&pbancKndCd=01&previewYn=0",
+      "posted_at": "2026-12-24",
+      "apply_start": null,
+      "apply_end": null,
+      "region": "경기도 (여러 지역)",
+      "address": null,
+      "housing_type": "매입임대",
+      "target": null,
+      "summary": "매입임대",
+      "apply_method": "GH 주택청약·임대센터(apply.gh.or.kr)에서 신청\n자격·임대료·일정 등 자세한 내용은 공고 원문(첨부 공고문)에서 확인하세요",
+      "institution": "GH",
+      "attachments": [
+        {
+          "name": "수원 창업특화주택 입주자 모집 공고문(2026.12.24. 공고).hwp",
+          "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancDetailView.do?pbancNo=949&pbancKndCd=01&previewYn=0",
+          "kind": "공고문"
+        },
+        {
+          "name": "수원 창업특화주택 입주자 모집 공고문(2026.12.24. 공고).pdf",
+          "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancDetailView.do?pbancNo=949&pbancKndCd=01&previewYn=0",
+          "kind": "공고문"
+        }
+      ],
+      "alert": false,
+      "tags": [
+        "광명 포함 여부 확인 필요"
+      ],
+      "map_url": null,
+      "alert_reason": "청년·신혼 등 대상",
+      "notified_at": null,
+      "reminded_at": null,
+      "first_seen_at": "2026-12-24T19:24:01+09:00"
+    },
+    {
       "key": "myhome:21700",
       "source": "myhome",
       "source_id": "21700",
@@ -66,7 +104,7 @@
       "tags": [],
       "map_url": "https://map.naver.com/p/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EA%B4%91%EB%AA%85%EC%8B%9C%20%EC%86%8C%ED%95%98%EB%8F%99%201342-5",
       "alert_reason": null,
-      "duplicate_of": "gm_corp:197",
+      "duplicate_of": "gm_city:bbs-20261224093704699",
       "notified_at": null,
       "reminded_at": null,
       "first_seen_at": "2026-12-23T18:59:46+09:00"
@@ -123,7 +161,7 @@
       "notified_at": "2026-12-23T18:59:48+09:00",
       "reminded_at": null,
       "first_seen_at": "2026-12-23T18:59:46+09:00",
-      "duplicate_of": "myhome:21700"
+      "duplicate_of": "gm_city:bbs-20261224093704699"
     },
     {
       "key": "lh:2015122300021166",
