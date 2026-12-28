@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T19:24:02+09:00",
+  "updated_at": "2026-12-28T20:34:06+09:00",
   "notices": [
     {
       "key": "gm_city:bbs-20261224093704699",
@@ -145,12 +145,12 @@
           }
         },
         {
-          "name": "1 광명소하 입주자 추가모집 공고문.pdf",
+          "name": "1. 광명소하 입주자 추가모집 공고문.pdf",
           "kind": "gmuc",
           "url": "https://house.gmuc.co.kr/jsp/admin/fileDownload.jsp",
           "form": {
             "file_id": "125",
-            "detail_file_id": "309"
+            "detail_file_id": "313"
           }
         }
       ],
