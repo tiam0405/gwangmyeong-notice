@@ -1,6 +1,44 @@
 {
-  "updated_at": "2026-12-29T17:18:05+09:00",
+  "updated_at": "2026-12-30T16:53:30+09:00",
   "notices": [
+    {
+      "key": "gm_city:nftc-69638",
+      "source": "gm_city",
+      "source_id": "nftc-69638",
+      "title": "2027년 경기주택도시공사 기존주택 전세임대 입주자 모집 공고 알림",
+      "url": "https://www.gm.go.kr/pt/user/nftcBbs/BD_selectNftcBbsDetail.do?q_nftcBbsCode=1001&q_nftcBbsMgtno=69638",
+      "posted_at": "2026-12-30",
+      "apply_start": null,
+      "apply_end": null,
+      "region": "경기도 광명시",
+      "address": null,
+      "housing_type": "전세임대",
+      "target": "고령자, 장애인, 수급자, 한부모",
+      "summary": "모집호수 : 60호",
+      "apply_method": "신청장소: 입주자 모집공고일(2026. 12. 30.) 현재 신청자의 주민등록이 등재된 거주지의 행정복지센터\n자격·임대료·일정 등 자세한 내용은 공고 원문(첨부 공고문)에서 확인하세요",
+      "institution": "광명시청 통합돌봄과",
+      "attachments": [
+        {
+          "name": "2027년 기존주택전세임대 입주자 모집 공고.pdf",
+          "kind": "eminwon",
+          "url": "https://eminwon.gm.go.kr/emwp/jsp/ofr/FileDownNew.jsp",
+          "form": {
+            "user_file_nm": "2027년 기존주택전세임대 입주자 모집 공고.pdf",
+            "sys_file_nm": "2027년 기존주택전세임대 입주자 모집 공고_ofr_ofr_7EfqPWE0v2@8YwEc_20261229103517091_1.pdf",
+            "file_path": "/ntishome/file/upload/ofr/ofr/20261229"
+          }
+        }
+      ],
+      "alert": true,
+      "tags": [
+        "고령자 해당 가능"
+      ],
+      "map_url": null,
+      "alert_reason": null,
+      "notified_at": "2026-12-30T16:53:30+09:00",
+      "reminded_at": null,
+      "first_seen_at": "2026-12-30T16:53:28+09:00"
+    },
     {
       "key": "gm_city:bbs-20261224093704699",
       "source": "gm_city",
@@ -19,9 +57,9 @@
       "institution": "광명시청 예산법무과",
       "attachments": [
         {
-          "name": "광명소하 입주자 추가모집 공고문.hwpx",
+          "name": "1. 광명소하 입주자 추가모집 공고문.pdf",
           "kind": "file",
-          "url": "https://www.gm.go.kr/component/file/ND_fileDownload.do?q_fileSn=303126&q_fileId=4d32edf9-6ffb-4f42-85e9-e524cbaa8668"
+          "url": "https://www.gm.go.kr/component/file/ND_fileDownload.do?q_fileSn=303126&q_fileId=91b462ea-bb83-4780-8441-4ae7b89add8f"
         },
         {
           "name": "서류신청 별첨서류.hwpx",
