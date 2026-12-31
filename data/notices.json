@@ -1,6 +1,50 @@
 {
-  "updated_at": "2026-12-31T02:00:49+09:00",
+  "updated_at": "2026-12-31T20:00:00+09:00",
   "notices": [
+    {
+      "key": "gh:sr7155-863",
+      "source": "gh",
+      "source_id": "sr7155-863",
+      "title": "신혼·신생아 매입임대주택Ⅱ(전세형) 예비입주자 모집공고",
+      "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancDetailView.do?pbancNo=863&pbancKndCd=01&previewYn=0",
+      "posted_at": "2026-12-31",
+      "apply_start": null,
+      "apply_end": "2027-01-15",
+      "region": "경기도 (여러 지역)",
+      "address": null,
+      "housing_type": "매입임대",
+      "target": null,
+      "summary": "매입임대",
+      "apply_method": "GH 주택청약·임대센터(apply.gh.or.kr)에서 신청\n자격·임대료·일정 등 자세한 내용은 공고 원문(첨부 공고문)에서 확인하세요",
+      "institution": "GH",
+      "attachments": [
+        {
+          "name": "26년 신혼·신생아매입임대Ⅱ(전세형)모집공고_공고일_261231.hwp",
+          "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancDetailView.do?pbancNo=863&pbancKndCd=01&previewYn=0",
+          "kind": "공고문"
+        },
+        {
+          "name": "26년 신혼·신생아매입임대Ⅱ(전세형)모집공고_공고일_261231.pdf",
+          "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancDetailView.do?pbancNo=863&pbancKndCd=01&previewYn=0",
+          "kind": "공고문"
+        },
+        {
+          "name": "신혼신생아매입임대 주택목록_72호_공고일_261231.pdf",
+          "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancDetailView.do?pbancNo=863&pbancKndCd=01&previewYn=0",
+          "kind": "공고문"
+        }
+      ],
+      "alert": false,
+      "tags": [
+        "광명 포함 여부 확인 필요"
+      ],
+      "map_url": null,
+      "alert_reason": "청년·신혼 등 대상",
+      "duplicate_of": "lh:2015122300021246",
+      "notified_at": null,
+      "reminded_at": null,
+      "first_seen_at": "2026-12-31T19:59:30+09:00"
+    },
     {
       "key": "lh:2015122300021246",
       "source": "lh",
